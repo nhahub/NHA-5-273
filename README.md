@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This graduation project aims to turn synthetic healthcare data into useful insights through data analysis and interactive dashboards.
+This graduation project aims to turn healthcare data into useful insights through data analysis and interactive dashboards.
 
 Using Python, SQL, and Power BI, we prepare, explore, and analyze healthcare data to understand patient outcomes, evaluate hospital performance, identify operational issues, and visualize key trends that can support better resource planning and decision-making.
 
